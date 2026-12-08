@@ -1,0 +1,7 @@
+Flask==3.0.3
+requests==2.32.3
+beautifulsoup4==4.12.3
+python-dotenv==1.0.1
+gunicorn==22.0.0
+yt-dlp==2024.10.22
+imageio-ffmpeg==0.5.1
