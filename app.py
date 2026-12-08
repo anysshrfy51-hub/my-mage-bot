@@ -20,7 +20,7 @@ import yt_dlp
 import imageio_ffmpeg
 
 # ==================== إعدادات ====================
-load_dotenv("env.txt")
+load_dotenv()
 logging.basicConfig(level=logging.INFO, format="%(asctime)s | %(levelname)-7s | %(message)s")
 log = logging.getLogger("img-bot")
 app = Flask(__name__)
