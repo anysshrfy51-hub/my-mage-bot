@@ -198,7 +198,7 @@ def handle_message(update):
 # ==================== مسارات الويب ====================
 @app.route("/")
 def index():
-    return "البوت يعمل بنجاح!"
+    return render_template("index.html")
 
 @app.route(f"/webhook/{WEBHOOK_SECRET}", methods=["POST"])
 def webhook():
